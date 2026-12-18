@@ -1,0 +1,7 @@
+{
+  "name": "timekeeper",
+  "version": "0.1.0",
+  "description": "일정 텍스트를 시간순으로 정리하고, 겹침과 빈 시간을 짚어 주는 일정 비서 에이전트",
+  "license": "MIT",
+  "keywords": ["schedule", "planner", "agent"]
+}

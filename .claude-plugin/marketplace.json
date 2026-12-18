@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "timekeeper",
+  "description": "일정 정리 비서 타임키퍼",
+  "owner": {
+    "name": "timekeeper"
+  },
+  "plugins": [
+    {
+      "name": "timekeeper",
+      "description": "일정 텍스트를 시간순으로 정리하고 겹침과 빈 시간을 짚어 주는 일정 비서",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
